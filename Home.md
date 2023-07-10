@@ -2,7 +2,7 @@
 
 
 ## 프로젝트 목표, 철학
-
+[페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C,-%EC%B2%A0%ED%95%99)
 
 
 ## 프로젝트 전체 소개
