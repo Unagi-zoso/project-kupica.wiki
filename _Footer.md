@@ -1,3 +1,4 @@
-기술 블로그
+[kupica-wiki-home](https://github.com/Unagi-zoso/project-kupica/wiki/)
 
-https://unagi-zoso.tistory.com/
+
+[기술 블로그](https://unagi-zoso.tistory.com/)
