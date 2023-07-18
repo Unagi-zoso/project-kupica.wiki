@@ -18,3 +18,6 @@
 
 ## 이슈 정리
 [페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/7.-%EC%9D%B4%EC%8A%88-%EC%A0%95%EB%A6%AC)
+
+## 업데이트 노트
+[페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/7.-%EC%9D%B4%EC%8A%88-%EC%A0%95%EB%A6%AC)
