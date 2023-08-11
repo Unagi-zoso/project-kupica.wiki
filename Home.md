@@ -8,7 +8,7 @@
 [페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C,-%EC%B2%A0%ED%95%99)
 
 ## API 문서
-[페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/4.-API-%EB%AC%B8%EC%84%9C)
+[페이지 바로가기](https://unagi-zoso.github.io/kupica-docs/)
 
 ## ERD
 [페이지 바로가기](https://github.com/Unagi-zoso/project-kupica/wiki/5.-ERD)
